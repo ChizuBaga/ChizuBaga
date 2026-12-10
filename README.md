@@ -15,10 +15,10 @@
 # Introduction
 echo "Name: Dennis"
 echo "Age: 23"
-echo -e "Role: Year 3 Computer Science Undergraduate, \n All rounder ability"
+echo -e "Role: System Engineer DBA"
 echo "Hobby: Story Games & badminton"
 
-# Last updated: 4/3/2026
+# Last updated: 10/12/2026
 ```
 
 
